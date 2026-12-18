@@ -1,0 +1,17 @@
+{
+  "name": "jiuxiao-xinghan",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "pack": "node pack.cjs",
+    "check": "node path.mjs",
+    "verify": "node verify.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9",
+    "playwright": "1.62.1"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}

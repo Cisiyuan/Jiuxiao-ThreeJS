@@ -1,0 +1,8 @@
+node_modules/
+film/build/
+runtime.mjs
+打开漫游.html
+*.mp4
+*.mp3
+.env*
+__pycache__/
